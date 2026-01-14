@@ -7,7 +7,7 @@ import os
 st.set_page_config(page_title="Car Price Pro", layout="wide", page_icon="🚗")
 API_URL = "http://127.0.0.1:8001/predict"
 # Hardcoded Key as requested
-OPENROUTER_KEY = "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"
+OPENROUTER_KEY = "api-key-here"
 
 client = OpenAI(
     base_url="https://openrouter.ai/api/v1",
