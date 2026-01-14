@@ -1,0 +1,8 @@
+pandas
+fastapi
+uvicorn
+scikit-learn
+pydantic
+streamlit
+requests
+openai
